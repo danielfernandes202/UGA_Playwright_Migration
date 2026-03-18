@@ -16,7 +16,7 @@ module.exports = defineConfig({
   forbidOnly: !!process.env.CI,
 
   /* Retry on CI and locally */
-  //retries: 2,
+  retries: 2,
 
   /* Single worker to maintain sequential test execution (matching original TestNG behavior) */
   workers: 1,

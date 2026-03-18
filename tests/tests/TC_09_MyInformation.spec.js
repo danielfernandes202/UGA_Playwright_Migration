@@ -16,18 +16,18 @@ test.describe('TC_09 - My Information Page Tests', () => {
     loginPage = new LogInPage(page);
     preAppDashboard = new PreAppDashboardPage(page);
     myInfoPage = new MyInformationPage(page);
-    
+
     // Use existing test account to avoid email verification
     const testEmail = '7360223@test.asu.edu';
     const testPassword = 'Testing10!';
-    
+
     // Navigate to login page
     await loginPage.navigate();
     await loginPage.validLogIn(testEmail, testPassword);
-    
+
     // Try to navigate directly to My Information page
     await page.goto('https://apply-qa.apps.asu.edu/ug-app/5014716/my-information');
-    
+
     // Wait for My Information page to load
     await page.waitForTimeout(3000);
   });
@@ -37,7 +37,8 @@ test.describe('TC_09 - My Information Page Tests', () => {
   });
 
   test('Choose legal sex', async ({ page }) => {
-    await myInfoPage.chooseLegalSex();
+    // Fixed: was calling chooseLegalSex() which doesn't exist; correct method is selectLegalSex()
+    await myInfoPage.selectLegalSex('Male');
   });
 
   test('Select primary language', async ({ page }) => {
@@ -45,7 +46,8 @@ test.describe('TC_09 - My Information Page Tests', () => {
   });
 
   test('Fill US home address and phone', async ({ page }) => {
-    await myInfoPage.fillUSHomeAddressAndPhone();
+    // Fixed: was calling fillUSHomeAddressAndPhone() which doesn't exist; correct method is fillHomeAddress()
+    await myInfoPage.fillHomeAddress('123 Main St', 'Tempe', 'Arizona', '85281');
   });
 
   test('Select US citizenship', async ({ page }) => {

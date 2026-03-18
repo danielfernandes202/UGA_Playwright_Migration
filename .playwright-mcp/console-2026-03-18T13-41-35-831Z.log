@@ -1,0 +1,5 @@
+[    1181ms] [ERROR] No token or uuid found @ https://apply-qa.apps.asu.edu/assets/index-0-G2qvvC.js:630
+[    1957ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:0
+[    1961ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/:0
+[   53731ms] [ERROR] No token or uuid found @ https://apply-qa.apps.asu.edu/assets/index-0-G2qvvC.js:630
+[   54119ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/:0
