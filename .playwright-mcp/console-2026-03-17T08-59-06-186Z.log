@@ -1,0 +1,7 @@
+[   61752ms] Uncaught (in promise) Error: reCAPTCHA Timeout (o)
+    at <anonymous> (https://www.gstatic.com/recaptcha/releases/QvLuXwupqtKCyjBw2xIzFLIf/recaptcha__en.js:1481:192)
+    at m (https://www.gstatic.com/recaptcha/releases/QvLuXwupqtKCyjBw2xIzFLIf/recaptcha__en.js:626:101)
+[   81330ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-program:0
+[   94917ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  209952ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  232689ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0

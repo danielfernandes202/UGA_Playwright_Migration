@@ -1,0 +1,14 @@
+[     902ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/:0
+[    1049ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:0
+[    1308ms] [ERROR] No token or uuid found @ https://apply-qa.apps.asu.edu/assets/index-CDHl7iu1.js:630
+[   37327ms] [ERROR] No token or uuid found @ https://apply-qa.apps.asu.edu/assets/index-CDHl7iu1.js:630
+[   37549ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/login:0
+[   37580ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/login:0
+[   71617ms] [ERROR] No token or uuid found @ https://apply-qa.apps.asu.edu/assets/index-CDHl7iu1.js:630
+[   71866ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/create:0
+[   71888ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/create:0
+[  103625ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/create:0
+[  134183ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/create:0
+[  211052ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/create:0
+[  213266ms] [ERROR] No token or uuid found @ https://apply-qa.apps.asu.edu/assets/index-CDHl7iu1.js:630
+[  213556ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/verify-email:0

@@ -1,0 +1,28 @@
+[     243ms] [ERROR] No token or uuid found @ https://apply-qa.apps.asu.edu/assets/index-CDHl7iu1.js:630
+[     363ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:0
+[     396ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/login:0
+[     956ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/login:0
+[    4277ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/dashboard:0
+[   55407ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/dashboard:0
+[   56195ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  100370ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  119271ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-schools:0
+[  132912ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  133791ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-schools:0
+[  147358ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  148993ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-schools:0
+[  162894ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  163475ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-schools:0
+[  177311ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  177933ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-schools:0
+[  191752ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  192625ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-schools:0
+[  206546ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  207244ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-schools:0
+[  218468ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-schools:0
+[  232451ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  233582ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-schools:0
+[  247486ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  248102ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-schools:0
+[  260697ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0
+[  294826ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014711/my-information:0

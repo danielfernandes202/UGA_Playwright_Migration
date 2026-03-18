@@ -1,0 +1,15 @@
+[    1198ms] [ERROR] No token or uuid found @ https://apply-qa.apps.asu.edu/assets/index-CDHl7iu1.js:630
+[    2134ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/login:0
+[   18489ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/login:0
+[   22283ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/dashboard:0
+[   60972ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/dashboard:0
+[   62257ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014644/my-information:0
+[  142867ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014644/my-information:0
+[  172691ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014644/my-information:0
+[  180442ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014644/my-program:0
+[  265930ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014644/my-program:0
+[  294033ms] [ERROR] Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: "frame-ancestors 'self'". The violation has been logged, but no further action has been taken.
+ @ :0
+[  294184ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014644/my-schools:0
+[  306786ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014644/my-schools:0
+[  315769ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014644/my-schools:0

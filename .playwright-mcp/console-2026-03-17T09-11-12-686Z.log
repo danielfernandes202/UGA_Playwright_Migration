@@ -1,0 +1,11 @@
+[    1875ms] TypeError: Cannot read properties of null (reading 'parentNode')
+    at G (https://www.asu.edu/sites/default/files/js/js_LBHK8XG_Nlf_BBMfh1QV_qDfO_S1YnANtnZgsJptFGA.js?scope=footer&delta=0&language=en&theme=asu_edu&include=eJxdikEOgCAMBD8E6ZNIgZoYkJK2xPB7EW-ednZ2UUegPEBtVnI3Re0oJcTKqSj8usP1PpiNBL7we9heCJOFxEKw0b-4lyjYMiS-Ojdqpr6eS8l8APnqMOQ:516:3854)
+    at n (https://www.asu.edu/sites/default/files/js/js_LBHK8XG_Nlf_BBMfh1QV_qDfO_S1YnANtnZgsJptFGA.js?scope=footer&delta=0&language=en&theme=asu_edu&include=eJxdikEOgCAMBD8E6ZNIgZoYkJK2xPB7EW-ednZ2UUegPEBtVnI3Re0oJcTKqSj8usP1PpiNBL7we9heCJOFxEKw0b-4lyjYMiS-Ojdqpr6eS8l8APnqMOQ:516:1528)
+[    1876ms] TypeError: Cannot read properties of null (reading 'textContent')
+    at https://www.asu.edu/sites/default/files/js/js_LBHK8XG_Nlf_BBMfh1QV_qDfO_S1YnANtnZgsJptFGA.js?scope=footer&delta=0&language=en&theme=asu_edu&include=eJxdikEOgCAMBD8E6ZNIgZoYkJK2xPB7EW-ednZ2UUegPEBtVnI3Re0oJcTKqSj8usP1PpiNBL7we9heCJOFxEKw0b-4lyjYMiS-Ojdqpr6eS8l8APnqMOQ:559:379
+    at NodeList.forEach (<anonymous>)
+    at M (https://www.asu.edu/sites/default/files/js/js_LBHK8XG_Nlf_BBMfh1QV_qDfO_S1YnANtnZgsJptFGA.js?scope=footer&delta=0&language=en&theme=asu_edu&include=eJxdikEOgCAMBD8E6ZNIgZoYkJK2xPB7EW-ednZ2UUegPEBtVnI3Re0oJcTKqSj8usP1PpiNBL7we9heCJOFxEKw0b-4lyjYMiS-Ojdqpr6eS8l8APnqMOQ:559:326)
+    at n (https://www.asu.edu/sites/default/files/js/js_LBHK8XG_Nlf_BBMfh1QV_qDfO_S1YnANtnZgsJptFGA.js?scope=footer&delta=0&language=en&theme=asu_edu&include=eJxdikEOgCAMBD8E6ZNIgZoYkJK2xPB7EW-ednZ2UUegPEBtVnI3Re0oJcTKqSj8usP1PpiNBL7we9heCJOFxEKw0b-4lyjYMiS-Ojdqpr6eS8l8APnqMOQ:516:1528)
+[    1876ms] TypeError: Cannot read properties of undefined (reading 'register')
+    at X (https://www.asu.edu/sites/default/files/js/js_LBHK8XG_Nlf_BBMfh1QV_qDfO_S1YnANtnZgsJptFGA.js?scope=footer&delta=0&language=en&theme=asu_edu&include=eJxdikEOgCAMBD8E6ZNIgZoYkJK2xPB7EW-ednZ2UUegPEBtVnI3Re0oJcTKqSj8usP1PpiNBL7we9heCJOFxEKw0b-4lyjYMiS-Ojdqpr6eS8l8APnqMOQ:559:1699)
+    at n (https://www.asu.edu/sites/default/files/js/js_LBHK8XG_Nlf_BBMfh1QV_qDfO_S1YnANtnZgsJptFGA.js?scope=footer&delta=0&language=en&theme=asu_edu&include=eJxdikEOgCAMBD8E6ZNIgZoYkJK2xPB7EW-ednZ2UUegPEBtVnI3Re0oJcTKqSj8usP1PpiNBL7we9heCJOFxEKw0b-4lyjYMiS-Ojdqpr6eS8l8APnqMOQ:516:1528)

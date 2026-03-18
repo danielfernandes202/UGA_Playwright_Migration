@@ -1,0 +1,127 @@
+- generic [ref=e1]:
+  - link [ref=e2] [cursor=pointer]:
+    - /url: "#"
+    - text: ___
+  - generic [ref=e38]:
+    - generic [ref=e39]:
+      - link "Skip to Main Content" [ref=e40] [cursor=pointer]:
+        - /url: "#main-content"
+      - banner [ref=e41]:
+        - generic [ref=e43]:
+          - link "Home" [ref=e44] [cursor=pointer]:
+            - /url: /dashboard
+            - img "ASU Logo" [ref=e45]
+          - generic [ref=e46]:
+            - button "Profile menu" [expanded] [active] [ref=e47] [cursor=pointer]:
+              - img [ref=e48]
+            - menu "Profile menu options" [ref=e50]:
+              - generic [ref=e51]:
+                - generic [ref=e52]:
+                  - img [ref=e54]
+                  - generic [ref=e56]:
+                    - paragraph [ref=e57]: Armand Adams
+                    - paragraph [ref=e58]: wilford_wilderman5@test.asu.edu
+                - separator [ref=e59]
+              - menuitem "Dashboard" [ref=e61] [cursor=pointer]:
+                - img [ref=e62]
+                - text: Dashboard
+              - generic [ref=e64]:
+                - menuitem "Edit profile" [ref=e66] [cursor=pointer]:
+                  - img [ref=e67]
+                  - text: Edit profile
+                - separator [ref=e69]
+              - menuitem "Sign out" [ref=e71] [cursor=pointer]:
+                - img [ref=e72]
+                - text: Sign out
+      - main [ref=e74]:
+        - heading "Welcome back, Armand!" [level=1] [ref=e80]:
+          - generic [ref=e81]: Welcome back, Armand!
+        - heading "Applications forwilford_wilderman5@test.asu.edu" [level=2] [ref=e83]
+        - generic [ref=e88]:
+          - generic [ref=e89]:
+            - generic [ref=e90]: In-progress applications
+            - separator [ref=e91]
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - paragraph [ref=e95]: Continue your application
+                - paragraph
+                - paragraph
+              - paragraph [ref=e96]: "Application ID: 5014644"
+            - generic [ref=e97]:
+              - paragraph [ref=e98]: "Step 2: My program"
+              - button "Continue" [ref=e99] [cursor=pointer]:
+                - text: Continue
+                - img [ref=e100]
+          - paragraph [ref=e102]
+          - link "View previously submitted applications" [ref=e105] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e106]:
+          - separator [ref=e111]
+          - generic [ref=e114]:
+            - generic [ref=e117]:
+              - heading "Application FAQ" [level=2] [ref=e118]
+              - button "What do I need to complete my application to ASU?" [ref=e121] [cursor=pointer]:
+                - generic [ref=e122]:
+                  - paragraph [ref=e123]: What do I need to complete my application to ASU?
+                  - paragraph [ref=e124]:
+                    - img [ref=e125]
+              - button "How long will it take to complete the application?" [ref=e129] [cursor=pointer]:
+                - generic [ref=e130]:
+                  - paragraph [ref=e131]: How long will it take to complete the application?
+                  - paragraph [ref=e132]:
+                    - img [ref=e133]
+              - button "Is there an application fee?" [ref=e137] [cursor=pointer]:
+                - generic [ref=e138]:
+                  - paragraph [ref=e139]: Is there an application fee?
+                  - paragraph [ref=e140]:
+                    - img [ref=e141]
+              - button "When will I hear back from ASU after submitting my application?" [ref=e145] [cursor=pointer]:
+                - generic [ref=e146]:
+                  - paragraph [ref=e147]: When will I hear back from ASU after submitting my application?
+                  - paragraph [ref=e148]:
+                    - img [ref=e149]
+              - button "Do I need my transcripts before I apply?" [ref=e153] [cursor=pointer]:
+                - generic [ref=e154]:
+                  - paragraph [ref=e155]: Do I need my transcripts before I apply?
+                  - paragraph [ref=e156]:
+                    - img [ref=e157]
+            - generic [ref=e159]:
+              - generic [ref=e161]:
+                - heading "Why ASU?" [level=2] [ref=e162]
+                - paragraph [ref=e163]: At Arizona State University, we offer more than 400 undergraduate degrees that will prepare you to excel wherever you go in life. You can personalize your course of study and experience a transformative academic journey that will help you succeed in the 21st century.
+              - generic [ref=e164]:
+                - generic [ref=e167]:
+                  - 'heading "Repeatedly ranked #1" [level=3] [ref=e168]'
+                  - paragraph [ref=e169]: "ASU consistently ranks #1 in innovation (U.S. News & World Report), sustainability (Sustainability Tracking, Assessment and Rating System) and global impact (Times Higher Education) – all the areas that matter."
+                - generic [ref=e172]:
+                  - heading "Faculty excellence" [level=3] [ref=e173]
+                  - paragraph [ref=e174]: Some of the world's top professors lead academic instruction across our 16 unique colleges and schools. You will learn alongside professors and researchers as they explore innovative ideas and make groundbreaking discoveries.
+        - button "Need Help" [ref=e179] [cursor=pointer]:
+          - img [ref=e181]
+          - paragraph [ref=e183]: Help
+    - contentinfo [ref=e184]:
+      - generic [ref=e189]:
+        - navigation [ref=e190]:
+          - link "Maps and Locations" [ref=e191] [cursor=pointer]:
+            - /url: https://www.asu.edu/map/interactive/
+          - link "Jobs" [ref=e192] [cursor=pointer]:
+            - /url: https://www.asu.edu/asujobs
+          - link "Directory" [ref=e193] [cursor=pointer]:
+            - /url: https://isearch.asu.edu/asu-people/
+          - link "Contact ASU" [ref=e194] [cursor=pointer]:
+            - /url: " https://www.asu.edu/about/contact"
+          - link "My ASU" [ref=e195] [cursor=pointer]:
+            - /url: https://my.asu.edu/
+        - 'img "Repeatedly ranked #1 - 20+ lists in the last 3 years" [ref=e196]'
+      - navigation "University Legal and Compliance" [ref=e201]:
+        - link "Copyright and Trademark" [ref=e202] [cursor=pointer]:
+          - /url: https://www.asu.edu/copyright/
+        - link "Accessibility" [ref=e203] [cursor=pointer]:
+          - /url: https://www.asu.edu/accessibility/
+        - link "Privacy" [ref=e204] [cursor=pointer]:
+          - /url: https://www.asu.edu/privacy/
+        - link "Terms of Use" [ref=e205] [cursor=pointer]:
+          - /url: https://www.asu.edu/tou/
+        - link "Emergency" [ref=e206] [cursor=pointer]:
+          - /url: https://www.asu.edu/emergency/
