@@ -21,15 +21,26 @@ test.describe('TC_09 - My Information Page Tests', () => {
     const testEmail = '7360223@test.asu.edu';
     const testPassword = 'Testing10!';
 
-    // Navigate to login page
+    // Navigate to login page and log in
     await loginPage.navigate();
     await loginPage.validLogIn(testEmail, testPassword);
 
-    // Try to navigate directly to My Information page
-    await page.goto('https://apply-qa.apps.asu.edu/ug-app/5014716/my-information');
+    // Wait for login to redirect to dashboard (avoids fragile fixed timeout)
+    await page.waitForURL('**/dashboard**', { timeout: 30000 });
 
-    // Wait for My Information page to load
-    await page.waitForTimeout(3000);
+    // Navigate to My Information page — use the URL the app redirects to from the dashboard
+    // The app ID navigated from the dashboard will be correct for this account
+    const myInfoLink = page.getByRole('button', { name: /Step 1|My information/i }).first();
+    if (await myInfoLink.isVisible({ timeout: 5000 }).catch(() => false)) {
+      await myInfoLink.click();
+      await page.waitForURL('**/my-information**', { timeout: 20000 });
+    } else {
+      // Fallback: navigate directly using the known URL
+      await page.goto('https://apply-qa.apps.asu.edu/ug-app/5014716/my-information');
+    }
+
+    // Wait for My Information page heading to confirm page loaded
+    await page.waitForSelector('h1:has-text("My information")', { timeout: 30000 });
   });
 
   test('Validate My Information page display', async ({ page }) => {

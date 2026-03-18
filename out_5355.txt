@@ -1,0 +1,10 @@
+
+Running 3 tests using 1 worker
+
+My information page is displayed.
+  ✓  1 [chromium] › tests\tests\TC_09_MyInformation.spec.js:46:3 › TC_09 - My Information Page Tests › Validate My Information page display (10.3s)
+Selected legal sex: Male
+  ✓  2 [chromium] › tests\tests\TC_09_MyInformation.spec.js:50:3 › TC_09 - My Information Page Tests › Choose legal sex (12.2s)
+  ✓  3 [chromium] › tests\tests\TC_09_MyInformation.spec.js:55:3 › TC_09 - My Information Page Tests › Select primary language (11.8s)
+
+  3 passed (35.3s)

@@ -1,0 +1,62 @@
+Listing tests:
+  [chromium] › TC_01_LandingPage.spec.js:19:3 › TC_01 - Landing Page Tests › Validate footer links
+  [chromium] › TC_01_LandingPage.spec.js:23:3 › TC_01 - Landing Page Tests › Choose In-person MOL
+  [chromium] › TC_01_LandingPage.spec.js:28:3 › TC_01 - Landing Page Tests › Choose Online MOL
+  [chromium] › TC_01_LandingPage.spec.js:33:3 › TC_01 - Landing Page Tests › Choose Random MOL
+  [chromium] › TC_01_LandingPage.spec.js:38:3 › TC_01 - Landing Page Tests › Associate or Bachelor degree type selection
+  [chromium] › TC_01_LandingPage.spec.js:43:3 › TC_01 - Landing Page Tests › NDG/VUS degree type flow
+  [chromium] › TC_01_LandingPage.spec.js:48:3 › TC_01 - Landing Page Tests › Create random account
+  [chromium] › TC_01_LandingPage.spec.js:55:3 › TC_01 - Landing Page Tests › Validate Log In button
+  [chromium] › TC_01_LandingPage.spec.js:59:3 › TC_01 - Landing Page Tests › Validate View App Details
+  [chromium] › TC_02_VerifyEmail.spec.js:16:3 › TC_02 - Verify Email Tests › Verify email after account creation
+  [chromium] › TC_02_VerifyEmail.spec.js:29:3 › TC_02 - Verify Email Tests › Verify email page - Login button validation
+  [chromium] › TC_02_VerifyEmail.spec.js:39:3 › TC_02 - Verify Email Tests › Verify email page - App details check
+  [chromium] › TC_03_ResetPassword.spec.js:16:3 › TC_03 - Reset Password Tests › Reset password link navigation
+  [chromium] › TC_03_ResetPassword.spec.js:21:3 › TC_03 - Reset Password Tests › Reset password email verification
+  [chromium] › TC_03_ResetPassword.spec.js:27:3 › TC_03 - Reset Password Tests › Return to login from reset password
+  [chromium] › TC_04_LoginPage.spec.js:13:3 › TC_04 - Login Tests › Login with ASURITE
+  [chromium] › TC_04_LoginPage.spec.js:18:3 › TC_04 - Login Tests › Login with invalid email format
+  [chromium] › TC_04_LoginPage.spec.js:23:3 › TC_04 - Login Tests › Login with valid email but invalid password
+  [chromium] › TC_04_LoginPage.spec.js:28:3 › TC_04 - Login Tests › Login with valid email and valid password format
+  [chromium] › TC_05_PreAppDashboard.spec.js:21:3 › TC_05 - Pre-App Dashboard Tests › Validate pre-app submission page
+  [chromium] › TC_05_PreAppDashboard.spec.js:36:3 › TC_05 - Pre-App Dashboard Tests › Enter user names on pre-app dashboard
+  [chromium] › TC_05_PreAppDashboard.spec.js:49:3 › TC_05 - Pre-App Dashboard Tests › Select random birthday
+  [chromium] › TC_05_PreAppDashboard.spec.js:63:3 › TC_05 - Pre-App Dashboard Tests › Enter US phone number
+  [chromium] › TC_05_PreAppDashboard.spec.js:77:3 › TC_05 - Pre-App Dashboard Tests › Start new application
+  [chromium] › TC_06_ResetPassword_Extended.spec.js:16:3 › TC_06 - Extended Reset Password Tests › Reset password link accessibility
+  [chromium] › TC_06_ResetPassword_Extended.spec.js:26:3 › TC_06 - Extended Reset Password Tests › Reset password navigation flow
+  [chromium] › TC_06_ResetPassword_Extended.spec.js:39:3 › TC_06 - Extended Reset Password Tests › Reset password form validation
+  [chromium] › TC_06_ResetPassword_Extended.spec.js:52:3 › TC_06 - Extended Reset Password Tests › Reset password with invalid email format
+  [chromium] › TC_06_ResetPassword_Extended.spec.js:80:3 › TC_06 - Extended Reset Password Tests › Reset password with valid email
+  [chromium] › TC_06_ResetPassword_Extended.spec.js:96:3 › TC_06 - Extended Reset Password Tests › Return to login functionality
+  [chromium] › TC_06_ResetPassword_Extended.spec.js:108:3 › TC_06 - Extended Reset Password Tests › Reset password page accessibility
+  [chromium] › TC_06_ResetPassword_Extended.spec.js:122:3 › TC_06 - Extended Reset Password Tests › Reset password email placeholder
+  [chromium] › TC_06_ResetPassword_Extended.spec.js:130:3 › TC_06 - Extended Reset Password Tests › Reset password button state
+  [chromium] › TC_06_ResetPassword_Extended.spec.js:144:3 › TC_06 - Extended Reset Password Tests › Reset password error handling
+  [chromium] › TC_07_Login_Extended.spec.js:13:3 › TC_07 - Extended Login Tests › ASURITE login redirect validation
+  [chromium] › TC_07_Login_Extended.spec.js:28:3 › TC_07 - Extended Login Tests › ASURITE login page elements validation
+  [chromium] › TC_07_Login_Extended.spec.js:50:3 › TC_07 - Extended Login Tests › ASURITE login password visibility toggle
+  [chromium] › TC_07_Login_Extended.spec.js:65:3 › TC_07 - Extended Login Tests › Login form field validation
+  [chromium] › TC_07_Login_Extended.spec.js:83:3 › TC_07 - Extended Login Tests › Login page accessibility elements
+  [chromium] › TC_07_Login_Extended.spec.js:95:3 › TC_07 - Extended Login Tests › Return to login from external pages
+  [chromium] › TC_08_PreAppDashboard_Extended.spec.js:30:3 › TC_08 - Extended Pre-App Dashboard Tests › Birthday age validation - Greater than 24
+  [chromium] › TC_08_PreAppDashboard_Extended.spec.js:41:3 › TC_08 - Extended Pre-App Dashboard Tests › Birthday age validation - Less than 18
+  [chromium] › TC_08_PreAppDashboard_Extended.spec.js:52:3 › TC_08 - Extended Pre-App Dashboard Tests › Birthday age validation - Exactly 18
+  [chromium] › TC_08_PreAppDashboard_Extended.spec.js:64:3 › TC_08 - Extended Pre-App Dashboard Tests › Birthday age validation - Exactly 24
+  [chromium] › TC_08_PreAppDashboard_Extended.spec.js:76:3 › TC_08 - Extended Pre-App Dashboard Tests › Birthday dropdown functionality validation
+  [chromium] › TC_08_PreAppDashboard_Extended.spec.js:92:3 › TC_08 - Extended Pre-App Dashboard Tests › Phone number validation
+  [chromium] › TC_08_PreAppDashboard_Extended.spec.js:115:3 › TC_08 - Extended Pre-App Dashboard Tests › Form validation with empty required fields
+  [chromium] › TC_08_PreAppDashboard_Extended.spec.js:128:3 › TC_08 - Extended Pre-App Dashboard Tests › Optional field validation
+  [chromium] › TC_08_PreAppDashboard_Extended.spec.js:141:3 › TC_08 - Extended Pre-App Dashboard Tests › Need Help button functionality
+  [chromium] › TC_08_PreAppDashboard_Extended.spec.js:163:3 › TC_08 - Extended Pre-App Dashboard Tests › Page accessibility and navigation
+  [chromium] › TC_08_PreAppDashboard_Extended.spec.js:177:3 › TC_08 - Extended Pre-App Dashboard Tests › Form field placeholder and label validation
+  [chromium] › TC_09_MyInformation.spec.js:35:3 › TC_09 - My Information Page Tests › Validate My Information page display
+  [chromium] › TC_09_MyInformation.spec.js:39:3 › TC_09 - My Information Page Tests › Choose legal sex
+  [chromium] › TC_09_MyInformation.spec.js:44:3 › TC_09 - My Information Page Tests › Select primary language
+  [chromium] › TC_09_MyInformation.spec.js:48:3 › TC_09 - My Information Page Tests › Fill US home address and phone
+  [chromium] › TC_09_MyInformation.spec.js:53:3 › TC_09 - My Information Page Tests › Select US citizenship
+  [chromium] › TC_09_MyInformation.spec.js:57:3 › TC_09 - My Information Page Tests › Fill ABOR / Previous ASU affiliation
+  [chromium] › TC_09_MyInformation.spec.js:61:3 › TC_09 - My Information Page Tests › Select None of These Apply for military
+  [chromium] › TC_09_MyInformation.spec.js:65:3 › TC_09 - My Information Page Tests › Select No partner benefits
+  [chromium] › TC_09_MyInformation.spec.js:71:3 › TC_09 - My Information Page Tests › Save page
+Total: 60 tests in 9 files

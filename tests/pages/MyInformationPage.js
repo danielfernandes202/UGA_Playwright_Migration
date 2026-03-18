@@ -11,10 +11,13 @@ class MyInformationPage extends BasePage {
     // Former names
     this.addFormerName = page.getByRole('button', { name: 'Add a former name' });
 
-    // Legal sex
-    this.maleRadio = page.getByRole('radio', { name: 'Male' });
-    this.femaleRadio = page.getByRole('radio', { name: 'Female' });
-    this.xSexRadio = page.getByRole('radio', { name: 'X or another legal sex' });
+    // Legal sex – HeadlessUI renders duplicate elements per option (checked + hidden copy),
+    // causing strict mode violations when using getByRole alone.
+    // We scope to the 'Legal sex' radiogroup and take .first() to pick the real visible element.
+    const legalSexGroup = page.getByRole('radiogroup', { name: 'Legal sex' });
+    this.maleRadio = legalSexGroup.getByRole('radio', { name: 'Male', exact: true }).first();
+    this.femaleRadio = legalSexGroup.getByRole('radio', { name: 'Female', exact: true }).first();
+    this.xSexRadio = legalSexGroup.getByRole('radio', { name: 'X or another legal sex' }).first();
 
     // Primary language
     this.primaryLangDD = page.getByRole('combobox', { name: 'Primary language spoken at home' });
@@ -63,13 +66,16 @@ class MyInformationPage extends BasePage {
    * Select legal sex
    */
   async selectLegalSex(sex = 'Male') {
+    let target;
     if (sex === 'Male') {
-      await this.maleRadio.click();
+      target = this.maleRadio;
     } else if (sex === 'Female') {
-      await this.femaleRadio.click();
+      target = this.femaleRadio;
     } else if (sex === 'X') {
-      await this.xSexRadio.click();
+      target = this.xSexRadio;
     }
+    await target.scrollIntoViewIfNeeded();
+    await target.click();
     console.log(`Selected legal sex: ${sex}`);
   }
 
@@ -182,9 +188,17 @@ class MyInformationPage extends BasePage {
    * Select ASU affiliation
    */
   async fillASUAffiliation(affiliateId = '') {
-    // Select "I have never been affiliated with Arizona State University" by clicking the label
-    await this.page.getByText('I have never been affiliated with Arizona State University').click();
-    
+    // Use checkbox role to click reliably
+    const neverAffiliatedCheckbox = this.page.getByRole('checkbox', {
+      name: 'I have never been affiliated with Arizona State University'
+    });
+    await neverAffiliatedCheckbox.scrollIntoViewIfNeeded();
+    // Only click if not already checked to avoid toggling it off
+    const isChecked = await neverAffiliatedCheckbox.isChecked();
+    if (!isChecked) {
+      await neverAffiliatedCheckbox.click();
+    }
+
     if (affiliateId) {
       await this.asuAffiliationId.fill(affiliateId);
     }

@@ -1,0 +1,9 @@
+[     399ms] [ERROR] No token or uuid found @ https://apply-qa.apps.asu.edu/assets/index-0-G2qvvC.js:630
+[    1145ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/:0
+[    7053ms] [ERROR] No token or uuid found @ https://apply-qa.apps.asu.edu/assets/index-0-G2qvvC.js:630
+[    7356ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/signin:0
+[   25901ms] [ERROR] No token or uuid found @ https://apply-qa.apps.asu.edu/assets/index-0-G2qvvC.js:630
+[   26109ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/login:0
+[   28790ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/user/login:0
+[   31658ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/dashboard:0
+[   33709ms] [ERROR] Attestation check for Attribution Reporting on https://www.facebook.com failed. @ https://apply-qa.apps.asu.edu/ug-app/5014716/my-information:0
